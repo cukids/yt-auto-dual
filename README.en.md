@@ -2,8 +2,9 @@
 
 **Android Auto Full-Screen (`Dual F`) & Split-Screen (`Dual S`) Media Hub — No Dongle Required.**
 
-- 🌐 Official Page: [https://appsonlab.com/ko/dual/](https://appsonlab.com/ko/dual/)
-- 🏠 Developer: [AppsOnLab](https://appsonlab.com/)
+- 🌐 **Full Version & Official Site**: [https://appsonlab.com/](https://appsonlab.com/)
+- 📖 **Product Page**: [https://appsonlab.com/ko/dual/](https://appsonlab.com/ko/dual/)
+- 📦 **3-Day Free Trial Download (`v2_1.2.1.134`)**: [YT_Auto_Dual_F_S_Trial3D_Installer_v2_1.2.1.134_yt_auto_dual_APK.zip](https://github.com/cukids/yt-auto-dual/raw/main/releases/YT_Auto_Dual_F_S_Trial3D_Installer_v2_1.2.1.134_yt_auto_dual_APK.zip)
 - 🇰🇷 한국어 안내: [README.md](README.md)
 
 ![Youtube Auto Live Dual Package](assets/product_dual_package_main.png)
@@ -14,6 +15,12 @@
 - **Dual F (Full-Screen Mode)** — Full-screen YouTube, Live TV, and 22 FM radio streams
 - **Dual S (Split-Screen / Coolwalk Mode)** — Run media side-by-side with navigation
 - **Unified Installer (`sharedUserId`)** — Cleanly install and manage both `F` and `S` modes together
+
+## 3-Day Free Trial
+
+1. Download **`YT_Auto_Dual_F_S_Trial3D_Installer_v2_1.2.1.134_yt_auto_dual_APK.zip`** from the link above.
+2. Unzip and install `YT_Auto_Dual_F_S_Trial3D_Installer_v2_1.2.1.134_yt_auto_dual.apk` on your Android phone.
+3. For the full version and updates, visit [https://appsonlab.com/](https://appsonlab.com/).
 
 ## Previews
 
